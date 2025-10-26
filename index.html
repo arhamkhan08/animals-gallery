@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animals Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+        <h1 class="main-title">Wildlife Gallery</h1>
+        <p class="subtitle">Discover Amazing Animals</p>
+      <nav class="category-nav">
+        <button class="active" data-filter="all">All Animals</button>
+        <button data-filter="domestic">Pet & Farm Animals</button>
+        <button data-filter="forest">Forest Animals</button>
+        <button data-filter="wild">Wild Animals</button>
+        <button data-filter="birds">Birds</button>
+        <button data-filter="water">Water Animals</button>
+      </nav>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search animals...">
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="gallery" aria-label="Animal photo gallery">
+      <!-- Wild animals (featured) -->
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/247376/pexels-photo-247376.jpeg" data-name="Lion Pride">
+        <img src="https://images.pexels.com/photos/247376/pexels-photo-247376.jpeg" alt="Lion Pride" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/631317/pexels-photo-631317.jpeg" data-name="Majestic Tiger">
+        <img src="https://images.pexels.com/photos/631317/pexels-photo-631317.jpeg" alt="Majestic Tiger" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/133459/pexels-photo-133459.jpeg" data-name="Mountain Wolf">
+        <img src="https://images.pexels.com/photos/133459/pexels-photo-133459.jpeg" alt="Mountain Wolf" loading="lazy">
+      </figure>
+
+      <!-- Pet & Farm Animals (small familiar) -->
+      <figure class="card" data-category="domestic" data-full="https://images.pexels.com/photos/2194261/pexels-photo-2194261.jpeg" data-name="Golden Retriever Puppy">
+        <img src="https://images.pexels.com/photos/2194261/pexels-photo-2194261.jpeg" alt="Golden Retriever Puppy" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="domestic" data-full="https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg" data-name="Tabby Kitten">
+        <img src="https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg" alt="Tabby Kitten" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="domestic" data-full="https://images.pexels.com/photos/288621/pexels-photo-288621.jpeg" data-name="White Horse">
+        <img src="https://images.pexels.com/photos/288621/pexels-photo-288621.jpeg" alt="White Horse" loading="lazy">
+      </figure>
+
+      <!-- Forest / Small wildlife -->
+      <figure class="card" data-category="forest" data-full="https://images.pexels.com/photos/47547/squirrel-animal-cute-rodents-47547.jpeg" data-name="Red Squirrel">
+        <img src="https://images.pexels.com/photos/47547/squirrel-animal-cute-rodents-47547.jpeg" alt="Red Squirrel" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="forest" data-full="https://images.pexels.com/photos/1996333/pexels-photo-1996333.jpeg" data-name="Red Fox">
+        <img src="https://images.pexels.com/photos/1996333/pexels-photo-1996333.jpeg" alt="Red Fox" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="forest" data-full="https://images.pexels.com/photos/134452/pexels-photo-134452.jpeg" data-name="Brown Bear">
+        <img src="https://images.pexels.com/photos/134452/pexels-photo-134452.jpeg" alt="Brown Bear" loading="lazy">
+      </figure>
+
+      <!-- Wild animals (larger) -->
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/33045/lion-wild-africa-african.jpg" data-name="African Lion">
+        <img src="https://images.pexels.com/photos/33045/lion-wild-africa-african.jpg" alt="African Lion" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="birds" data-full="https://images.pexels.com/photos/37833/rainbow-lorikeet-parrots-australia-rainbow-37833.jpeg" data-name="Rainbow Lorikeets">
+        <img src="https://images.pexels.com/photos/37833/rainbow-lorikeet-parrots-australia-rainbow-37833.jpeg" alt="Rainbow Lorikeets" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/1054655/pexels-photo-1054655.jpeg" data-name="African Elephant">
+        <img src="https://images.pexels.com/photos/1054655/pexels-photo-1054655.jpeg" alt="African Elephant" loading="lazy">
+      </figure>
+
+      <!-- Birds -->
+      <figure class="card" data-category="birds" data-full="https://images.pexels.com/photos/349758/hummingbird-bird-birds-349758.jpeg" data-name="Hummingbird">
+        <img src="https://images.pexels.com/photos/349758/hummingbird-bird-birds-349758.jpeg" alt="Hummingbird" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="birds" data-full="https://images.pexels.com/photos/236622/pexels-photo-236622.jpeg" data-name="Macaw Parrot">
+        <img src="https://images.pexels.com/photos/236622/pexels-photo-236622.jpeg" alt="Macaw Parrot" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="birds" data-full="https://images.pexels.com/photos/158471/ibis-bird-red-animals-158471.jpeg" data-name="Scarlet Ibis">
+        <img src="https://images.pexels.com/photos/158471/ibis-bird-red-animals-158471.jpeg" alt="Scarlet Ibis" loading="lazy">
+      </figure>
+
+      <!-- Water animals (end) -->
+      <figure class="card" data-category="water" data-full="https://images.pexels.com/photos/225869/pexels-photo-225869.jpeg" data-name="Bottlenose Dolphin">
+        <img src="https://images.pexels.com/photos/225869/pexels-photo-225869.jpeg" alt="Bottlenose Dolphin" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="water" data-full="https://images.pexels.com/photos/1618606/pexels-photo-1618606.jpeg" data-name="Sea Turtle">
+        <img src="https://images.pexels.com/photos/1618606/pexels-photo-1618606.jpeg" alt="Sea Turtle" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="water" data-full="https://images.pexels.com/photos/923360/pexels-photo-923360.jpeg" data-name="Coral Reef Fish">
+        <img src="https://images.pexels.com/photos/923360/pexels-photo-923360.jpeg" alt="Coral Reef Fish" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/39857/leopard-leopard-spots-animal-wild-39857.jpeg" data-name="Leopard">
+        <img src="https://images.pexels.com/photos/39857/leopard-leopard-spots-animal-wild-39857.jpeg" alt="Leopard" loading="lazy">
+      </figure>
+
+      <figure class="card" data-category="wild" data-full="https://images.pexels.com/photos/3608263/pexels-photo-3608263.jpeg" data-name="Giraffe">
+        <img src="https://images.pexels.com/photos/3608263/pexels-photo-3608263.jpeg" alt="Giraffe" loading="lazy">
+      </figure>
+
+    </section>
+
+    <section class="about">
+      <h2>About Our Wildlife Gallery</h2>
+      <div class="about-grid">
+        <div class="about-section">
+          <h3>🌍 Our Mission</h3>
+          <p>To showcase the incredible diversity of Earth's wildlife through stunning photography, raising awareness about the importance of wildlife conservation and the beauty of nature.</p>
+        </div>
+        
+        <div class="about-section">
+          <h3>📸 The Collection</h3>
+          <p>Our curated collection features over 24 high-resolution images from talented wildlife photographers worldwide. Each image is carefully selected to highlight the unique characteristics and natural habitats of different species.</p>
+        </div>
+
+        <div class="about-section">
+          <h3>🎯 Features</h3>
+          <ul>
+            <li>High-resolution wildlife photography</li>
+            <li>Category filtering system</li>
+            <li>Interactive lightbox with navigation</li>
+            <li>Mobile-responsive design</li>
+            <li>Keyboard navigation support</li>
+          </ul>
+        </div>
+
+        <div class="about-section">
+          <h3>🌿 Conservation</h3>
+          <p>Many of these magnificent creatures face challenges in the wild. By sharing their beauty, we hope to inspire appreciation and support for wildlife conservation efforts worldwide.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo-tips">
+      <h2>Wildlife Photography Tips</h2>
+      <div class="tips-grid">
+        <div class="tip">
+          <h4>📷 Camera Settings</h4>
+          <p>Use fast shutter speeds (1/1000s or faster) for wildlife shots. This helps freeze motion and capture sharp details.</p>
+        </div>
+        <div class="tip">
+          <h4>🌅 Golden Hour</h4>
+          <p>The best lighting for wildlife photos is during golden hour - shortly after sunrise or before sunset.</p>
+        </div>
+        <div class="tip">
+          <h4>🔍 Focus Points</h4>
+          <p>When photographing animals, focus on their eyes. Sharp eyes create an emotional connection with viewers.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous">‹</button>
+    <div class="lb-content">
+      <img src="" alt="" class="lb-image">
+      <div class="lb-caption"></div>
+    </div>
+    <button class="lb-next" aria-label="Next">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
